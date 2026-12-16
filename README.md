@@ -1,0 +1,3 @@
+# GItGummu
+
+Initial repository setup.
